@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>அமுத விருந்து உணவகம்</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+}
+
+/* Navbar */
+nav{
+    background:#111;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    color:orange;
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:orange;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    background:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600') center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.6);
+    color:white;
+    padding:30px;
+    border-radius:10px;
+    animation:fadeIn 2s;
+}
+
+.hero-content h1{
+    font-size:50px;
+}
+
+.hero-content p{
+    margin:15px 0;
+    font-size:20px;
+}
+
+.btn{
+    background:orange;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:5px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Sections */
+section{
+    padding:60px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+/* About */
+.about p{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* Menu */
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:10px;
+}
+
+.card p{
+    padding:0 10px 15px;
+    color:orange;
+    font-weight:bold;
+}
+
+/* Gallery */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* Booking */
+.booking{
+    background:white;
+}
+
+.booking form{
+    max-width:500px;
+    margin:auto;
+}
+
+.booking input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.booking button{
+    width:100%;
+    padding:12px;
+    background:orange;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+.contact form{
+    max-width:500px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.contact button{
+    background:orange;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:10px;
+}
+
+.hero-content h1{
+    font-size:35px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<div class="top-bar">
+    <div class="logo">🍽 அமுதவிருந்து</div>
+
+    <div class="tagline">
+        அடுத்த முறையும் இங்கே வர வைக்கும் சுவை..! 🍴
+    </div>
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#booking">Booking</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- Home -->
+<section class="hero" id="home">
+<div class="hero-content">
+<h2>“அமுதவிருந்திற்கு உங்களை அன்புடன் வரவேற்கிறோம்”</h2>
+<p>Fresh Food • Great Taste • Best Experience</p>
+<a href="#menu" class="btn">View Menu</a>
+</div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+<h2>About Us</h2>
+
+<p>
+🍽 “அமுதவிருந்து உணவகம், சுவைமிகு உணவுகளின் இல்லம்.
+புதிய பொருட்களால் தயாரிக்கும் தரமான உணவு.
+பாரம்பரிய சுவையுடன் சிறந்த சேவை.
+ஒவ்வொரு உணவும் மறக்க முடியாத அனுபவம்.” 👍
+</p>
+</section>
+
+<!-- Menu -->
+<section id="menu">
+
+<h2>Our Menu</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<img src="data:image/jpeg;base64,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">
+<h3>Chicken Biryani</h3>
+<p>₹250</p>
+</div>
+
+<div class="card">
+<img src="https://www.mothersrecipe.com/cdn/shop/articles/panner-butter.jpg?v=1685449137">
+<h3>Paneer Butter Masala</h3>
+<p>₹220</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=600">
+<h3>Fried Rice</h3>
+<p>₹180</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600">
+<h3>Burger Combo</h3>
+<p>₹199</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+
+<h2>Food Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600">
+
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600">
+
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600">
+
+<img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600">
+
+</div>
+
+</section>
+
+<!-- Booking -->
+<section class="booking" id="booking">
+
+<h2>Book a Table</h2>
+
+<form>
+<input type="text" placeholder="Your Name" required>
+
+<input type="date" required>
+
+<input type="time" required>
+
+<button type="submit">Reserve Table</button>
+</form>
+
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 Kochi, Kerala, India</p>
+<p>📞 +91 98765 43210</p>
+<p>✉ info@spicegarden.com</p>
+
+<br>
+
+<iframe
+src="https://maps.google.com/maps?q=Kochi&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="300"
+style="border:0;">
+</iframe>
+
+<br><br>
+
+<form>
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea rows="5" placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 அமுத விருந்து உணவகம்</p>
+<p>Fresh Food • Great Taste • Best Experience</p>
+</footer>
+
+</body>
+</html>
